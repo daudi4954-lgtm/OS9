@@ -1,0 +1,125 @@
+:root {
+    --primary-color: #25D366; /* WhatsApp Green */
+    --secondary-color: #128C7E; /* Dark Teal/Green for header/footer */
+    --text-color: #333;
+    --background-color: #f4f4f9; /* Light Grey background */
+    --shape-color: #FFC300; /* Yellow for the delivery shape */
+}
+
+/* Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--secondary-color);
+    margin: 0;
+    font-weight: 700;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Tagline */
+.tagline {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    max-width: 600px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #444; /* Slightly darker text for readability */
+}
+
+/* Order Button (CTA) */
+.order-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 40px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.order-button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.order-button i {
+    margin-right: 10px;
+}
+
+/* Delivery Shape */
+.delivery-shape {
+    background-color: var(--shape-color);
+    padding: 20px 30px;
+    border-radius: 20px; 
+    position: relative;
+    max-width: 350px;
+    margin-top: 20px;
+    transform: skewX(-5deg); 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.delivery-text {
+    font-size: 1.1em;
+    color: #000;
+    margin: 0;
+    font-weight: 600;
+    transform: skewX(5deg);
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 15px 0;
+    margin-top: auto; 
+    width: 100%;
+    font-size: 0.9em;
+    font-weight: 600; /* Makes the number stand out */
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive adjustments for mobile view */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+    .tagline {
+        font-size: 1.1em;
+    }
+    .order-button {
+        font-size: 1.2em;
+        padding: 12px 24px;
+    }
+}
